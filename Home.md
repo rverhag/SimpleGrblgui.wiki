@@ -11,4 +11,4 @@ Only 3 area's of interest.
 
 ![](https://github.com/rverhag/SimpleGrblgui/blob/master/WikiImages/Main_areas_small.jpg)
 
-
+To be continued...
