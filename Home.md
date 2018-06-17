@@ -11,7 +11,7 @@ Only 3 area's of interest.
 
 ![](https://github.com/rverhag/SimpleGrblgui/blob/master/WikiImages/Main_areas_small.jpg)
 
-Via the menu-items you can open a NC-file, configure the Grbl-settings and switch drawing-view to cameraview (if camera exists). See visual zeroing .
+Via the menu-items you can open a NC-file, configure the Grbl-settings and switch drawing-view to cameraview (if camera exists). 
 
 Via the main controlwindow you can move your machine around (Jog-buttons and speed-slider) and "zero" the workposition in a given workcoordinate (G54-G59). Finally you can send your machine home or direct to work-zero. With the spindle-button you can start and stop the spindle. 
 
